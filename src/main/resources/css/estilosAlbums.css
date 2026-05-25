@@ -1,0 +1,156 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 9 may 2026, 8:04:45 p.m.
+    Author     : liber
+*/
+
+/* Fondo general de la ventana de álbumes */
+.root {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #1A102D 0%,
+        #35165C 40%,
+        #5D1591 75%,
+        #7010A8 100%
+    );
+    -fx-font-family: "Segoe UI", "Arial";
+}
+
+/* Barra superior */
+.header {
+    -fx-background-color: rgba(15, 8, 35, 0.85);
+    -fx-padding: 10px 22px 10px 22px;
+    -fx-alignment: center-left;
+}
+
+/* Texto/logo Music App */
+.logo-texto {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Icono musical pequeño */
+.logo-icono {
+    -fx-text-fill: #D06BFF;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* Botón cerrar sesión */
+.boton-cerrar {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 7px 14px 7px 14px;
+    -fx-cursor: hand;
+}
+
+.boton-cerrar:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.22);
+}
+
+.boton-cerrar:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+    -fx-padding: 25px 28px 25px 28px;
+}
+
+/* Título Tus Álbumes */
+.titulo-albums {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Subtítulo */
+.subtitulo-albums {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 12px;
+}
+
+/* Contenedor de tarjetas */
+.contenedor-tarjetas {
+    -fx-hgap: 22px;
+    -fx-vgap: 22px;
+    -fx-padding: 20px 0 0 0;
+}
+
+/* Tarjeta de álbum */
+.tarjeta-album {
+    -fx-background-color: rgba(95, 42, 139, 0.90);
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 15, 0.3, 0, 5);
+    -fx-cursor: hand;
+}
+
+/* Efecto al pasar el mouse sobre la tarjeta */
+.tarjeta-album:hover {
+    -fx-background-color: rgba(112, 48, 165, 0.95);
+    -fx-border-color: rgba(255, 255, 255, 0.35);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 18, 0.3, 0, 8);
+}
+
+/* Imagen de portada */
+.portada-album {
+    -fx-background-radius: 12px 12px 0 0;
+    -fx-border-radius: 12px 12px 0 0;
+}
+
+/* Parte inferior de la tarjeta */
+.info-album {
+    -fx-background-color: rgba(84, 34, 130, 0.95);
+    -fx-background-radius: 0 0 12px 12px;
+    -fx-border-radius: 0 0 12px 12px;
+    -fx-padding: 12px 10px 10px 10px;
+}
+
+/* Nombre del álbum */
+.nombre-album {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Artista */
+.artista-album {
+    -fx-text-fill: rgba(255, 255, 255, 0.80);
+    -fx-font-size: 10px;
+}
+
+/* Año */
+.anio-album {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 9px;
+}
+
+/* Número de canciones */
+.num-canciones {
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-font-size: 9px;
+}
+
+.logo-container {
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+    -fx-background-radius: 100px;
+    -fx-border-radius: 100px;
+    -fx-border-color: rgba(190, 120, 255, 0.70);
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(185, 95, 255, 0.45), 18, 0.30, 0, 5);
+}
+
+.login-logo {
+    -fx-opacity: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.30), 8, 0.25, 0, 2);
+}

@@ -1,0 +1,400 @@
+/* Fondo general */
+.root {
+    -fx-background-color: linear-gradient(
+        to bottom right,
+        #1A102D 0%,
+        #35165C 35%,
+        #5D1591 75%,
+        #7010A8 100%
+    );
+    -fx-font-family: "Segoe UI", "Arial";
+}
+
+/* Barra superior */
+.header-canciones {
+    -fx-background-color: rgba(15, 8, 35, 0.90);
+    -fx-padding: 10px 25px 10px 25px;
+}
+
+/* Botón volver */
+.boton-volver {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 7px 14px 7px 14px;
+    -fx-cursor: hand;
+}
+
+.boton-volver:hover {
+    -fx-background-color: rgba(255,255,255,0.20);
+}
+
+.boton-volver:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+}
+
+
+
+/* Contenedor principal */
+.contenedor-canciones {
+    -fx-padding: 25px;
+}
+
+/* Portada grande del álbum */
+.portada-detalle {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 18, 0.3, 0, 6);
+}
+
+/* Texto pequeño que dice ÁLBUM */
+.label-tipo {
+    -fx-text-fill: rgba(255, 255, 255, 0.60);
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+/* Nombre del álbum */
+.titulo-album-detalle {
+    -fx-text-fill: white;
+    -fx-font-size: 31px;
+    -fx-font-weight: bold;
+}
+
+/* Nombre del artista */
+.artista-detalle {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 13px;
+}
+
+/* Año y número de canciones */
+.info-detalle {
+    -fx-text-fill: rgba(255, 255, 255, 0.65);
+    -fx-font-size: 11px;
+}
+
+
+
+/* Portada pequeña inferior */
+.portada-actual {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.40), 8, 0.2, 0, 3);
+}
+
+/* Canción actual */
+.cancion-actual {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Artista actual */
+.artista-actual {
+    -fx-text-fill: rgba(255, 255, 255, 0.70);
+    -fx-font-size: 10px;
+}
+
+/* Botones anterior y siguiente */
+.boton-control {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-alignment: center;
+}
+
+.boton-control:hover {
+    -fx-text-fill: #d9b4ff;
+    -fx-scale-x: 1.12;
+    -fx-scale-y: 1.12;
+}
+
+.boton-control:pressed {
+    -fx-scale-x: 0.92;
+    -fx-scale-y: 0.92;
+}
+
+/* Botón principal de play/pausa */
+.boton-play {
+    -fx-background-color: white;
+    -fx-background-radius: 50px;
+    -fx-border-radius: 50px;
+    -fx-padding: 0;
+    -fx-alignment: center;
+    -fx-content-display: graphic-only;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 8, 0.25, 0, 2);
+}
+
+.boton-play:hover {
+    -fx-background-color: #f3f3f3;
+    -fx-scale-x: 1.08;
+    -fx-scale-y: 1.08;
+}
+
+.boton-play:pressed {
+    -fx-background-color: #dddddd;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* Labels de tiempo */
+.label-tiempo {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 10px;
+    -fx-pref-height: 3px;
+}
+
+/* Slider de progreso */
+.slider-progreso .track 
+{
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-background-radius: 1px;
+    -fx-pref-height: 3px;
+}
+
+.slider-progreso .thumb 
+{
+    -fx-background-color: white;
+    -fx-background-radius: 100px;
+    -fx-pref-width: 10px;
+    -fx-pref-height: 10px;
+}
+
+.slider-progreso .colored-track 
+{
+    -fx-background-color: white;
+}
+
+/* Slider de volumen */
+.slider-volumen .track 
+{
+    -fx-background-color: rgba(255, 255, 255, 0.30);
+    -fx-background-radius: 1px;
+    -fx-pref-height: 3px;
+}
+
+.slider-volumen .thumb {
+    -fx-background-color: white;
+    -fx-background-radius: 100px;
+    -fx-pref-width: 9px;
+    -fx-pref-height: 9px;
+}
+
+
+
+/* Label para errores o mensajes */
+.mensaje-error {
+    -fx-text-fill: #FFE0E0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* =========================
+   PANEL SUPERIOR: INFO ÁLBUM
+   ========================= */
+.panel-info-album {
+    -fx-background-color: linear-gradient(
+        to right,
+        rgba(48, 22, 78, 0.95) 0%,
+        rgba(91, 22, 138, 0.95) 100%
+    );
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.2, 0, 3);
+}
+
+/* =========================
+   PANEL INFERIOR: LISTA
+   ========================= */
+.panel-lista-canciones 
+{
+    -fx-background-color: linear-gradient(
+        to bottom,
+        rgba(96, 53, 143, 0.92) 0%,
+        rgba(123, 43, 180, 0.92) 100%
+        );
+    -fx-background-radius: 0px;
+    -fx-border-radius: 0px;
+    -fx-border-color: rgba(255, 255, 255, 0.10);
+    -fx-border-width: 0px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.20), 10, 0.2, 0, 2);
+}
+
+/* Fondo general del área central */
+.contenedor-canciones 
+{
+    -fx-background-color: transparent;
+}
+
+/* Encabezado superior de la lista de canciones */
+.encabezado-canciones {
+    -fx-background-color: rgba(0, 0, 0, 0.18);
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-border-color: rgba(255, 255, 255, 0.10);
+    -fx-border-width: 0 0 1px 0;
+}
+
+/* Texto del encabezado */
+.encabezado-texto {
+    -fx-text-fill: rgba(255, 255, 255, 0.65);
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Lista general */
+.lista-canciones {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 0 0 10px 10px;
+    -fx-border-radius: 0 0 10px 10px;
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-width: 0 1px 1px 1px;
+    -fx-control-inner-background: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* Fondo interno del ListView */
+.lista-canciones .viewport,
+.lista-canciones .virtual-flow,
+.lista-canciones .clipped-container,
+.lista-canciones .sheet 
+{
+    -fx-background-color: transparent;
+}
+
+/* Celdas del ListView */
+.lista-canciones .list-cell 
+{
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-text-fill: white;
+}
+
+/* Fila personalizada de cada canción */
+.fila-cancion 
+{
+    -fx-padding: 12px 18px 12px 18px;
+    -fx-alignment: center-left;
+    -fx-border-color: rgba(255, 255, 255, 0.06);
+    -fx-border-width: 0 0 1px 0;
+}
+
+/* Número de canción */
+.celda-numero 
+{
+    -fx-text-fill: rgba(255, 255, 255, 0.65);
+    -fx-font-size: 13px;
+}
+
+/* Título de canción */
+.celda-titulo 
+{
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+/* Duración */
+.celda-duracion 
+{
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 13px;
+    -fx-alignment: center-right;
+}
+
+/* Efecto hover */
+.lista-canciones .list-cell:hover .fila-cancion 
+{
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* Canción seleccionada */
+.lista-canciones .list-cell:selected .fila-cancion 
+{
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Texto de canción seleccionada */
+.lista-canciones .list-cell:selected .celda-titulo 
+{
+    -fx-font-weight: bold;
+}
+
+/* Número seleccionado */
+.lista-canciones .list-cell:selected .celda-numero 
+{
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Duración seleccionada */
+.lista-canciones .list-cell:selected .celda-duracion 
+{
+    -fx-text-fill: white;
+}
+
+/* ScrollBar del ListView */
+.lista-canciones .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.lista-canciones .scroll-bar:vertical .thumb 
+{
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-background-radius: 10px;
+}
+
+.lista-canciones .scroll-bar:vertical .track 
+{
+    -fx-background-color: transparent;
+}
+
+/* Ocultar barra horizontal */
+.lista-canciones .scroll-bar:horizontal 
+{
+    -fx-opacity: 0;
+    -fx-max-height: 0;
+    -fx-pref-height: 0;
+}
+
+/* Botón de reproducción aleatoria desactivado */
+.boton-shuffle {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-alignment: center;
+}
+
+.boton-shuffle:hover {
+    -fx-text-fill: white;
+    -fx-scale-x: 1.12;
+    -fx-scale-y: 1.12;
+}
+
+.boton-shuffle:pressed {
+    -fx-scale-x: 0.92;
+    -fx-scale-y: 0.92;
+}
+
+/* Botón de reproducción aleatoria activado */
+.boton-shuffle-activo {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1DB954;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-alignment: center;
+}
+
+.boton-shuffle-activo:hover {
+    -fx-text-fill: #1ed760;
+    -fx-scale-x: 1.12;
+    -fx-scale-y: 1.12;
+}
